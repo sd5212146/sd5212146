@@ -15,15 +15,15 @@
 ## 🧑‍💻 关于我 · About
 
 - 🔭 **方向 Focus** — 复古掌机（ANBERNIC RG34XX / H700、RG Rotate、MIYOO Flip 355）与 Android / 嵌入式 Linux 上的本地多媒体软件
-  <br>*Local media software for retro handhelds and embedded Linux / Android.*
+  <br>*Local media software for retro handhelds and embedded Linux / Android.*<br>
 - 🎵 **MuMuPlayer** — 掌机音乐播放器：开源版覆盖 H700 / MIYOO，Android 方屏版为 RG Rotate 打造
-  <br>*Music player for handhelds — open-source build for H700 / MIYOO, square-screen Android build for RG Rotate.*
+  <br>*Music player for handhelds — open-source build for H700 / MIYOO, square-screen Android build for RG Rotate.*<br>
 - 🎬 **MuMuVideo** — 三端本地视频播放器：H700 / MIYOO Flip 355 / Android
-  <br>*Local video player across three platforms: H700 / MIYOO Flip 355 / Android.*
+  <br>*Local video player across three platforms: H700 / MIYOO Flip 355 / Android.*<br>
 - 🧰 **小工具 Utilities** — NCM2MP3 · Poster · ABC：纯前端单页，零依赖、零构建、开箱即用
-  <br>*Zero-dependency single-page web tools — open and use, no build required.*
+  <br>*Zero-dependency single-page web tools — open and use, no build required.*<br>
 - 📫 **交流 Contact** — 欢迎在对应仓库提 Issue 反馈问题或提建议
-  <br>*Issues and suggestions are welcome in each repository.*
+  <br>*Issues and suggestions are welcome in each repository.*<br>
 
 ---
 
