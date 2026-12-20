@@ -17,6 +17,7 @@
 - 🎵 **MuMuPlayer** —— 掌机音乐播放器：开源版覆盖 H700 / MIYOO（[MuMu_Player-Open](https://github.com/sd5212146/MuMu_Player-Open)），Android 方屏版为 RG Rotate 打造（[MuMu_Player](https://github.com/sd5212146/MuMu_Player)）
 - 🎬 **MuMuVideo** —— 三端本地视频播放器（[MuMu_Video](https://github.com/sd5212146/MuMu_Video)）
 - 🎮 偶尔写点小游戏：[wordQC](https://github.com/sd5212146/wordQC) 文字传奇 Web
+- 🧰 纯前端小工具：[NCM2MP3](https://github.com/sd5212146/NCM2MP3) 音乐解析、[Poster](https://github.com/sd5212146/Poster) 光荣榜海报、[ABC](https://github.com/sd5212146/ABC) 单词通
 - 📫 反馈与交流：欢迎在对应仓库提 Issue
 
 ---
@@ -69,6 +70,39 @@
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
       </p>
       <p>多职业 · 装备掉落 · 技能学习 · 地图探索 · JSON 存档</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧰 更多项目
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🎧 <a href="https://github.com/sd5212146/NCM2MP3">NCM2MP3</a></h3>
+      <p>Miller 音乐解析工具<br>浏览器里解密网易云 NCM、编辑标签与歌词、在线匹配封面、批量导出</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+        <img src="https://img.shields.io/badge/offline--first-1E4E79?style=flat-square">
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🏅 <a href="https://github.com/sd5212146/Poster">Poster</a></h3>
+      <p>光荣榜海报生成器<br>三套模板 · 四种尺寸 · Canvas 2D 即填即出、批量导出 ZIP</p>
+      <p>
+        <img src="https://img.shields.io/badge/Canvas-2D-E34F26?style=flat-square">
+        <img src="https://img.shields.io/badge/no--build-brightgreen?style=flat-square">
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📚 <a href="https://github.com/sd5212146/ABC">ABC</a></h3>
+      <p>单词通 · Word Master<br>四级词库 9892 词的纯前端背单词：学习 / 复习 / 错词 / 综合测试</p>
+      <p>
+        <img src="https://img.shields.io/badge/localStorage-FF6B35?style=flat-square">
+        <img src="https://img.shields.io/badge/TTS-6B4FBB?style=flat-square">
+      </p>
     </td>
   </tr>
 </table>
