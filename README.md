@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=3B82F6&center=true&vCenter=true&width=660&lines=Hi%2C+I%27m+MuMu+SD+%F0%9F%91%8B;Retro+handheld+%C3%97+Embedded+Linux+%C3%97+Android;Open-source+media+apps%2C+built+for+fun" alt="MuMu SD" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=3B82F6&center=true&vCenter=true&width=660&lines=Hi%2C+I%27m+MuMu+SD;Retro+handheld+%C3%97+Embedded+Linux+%C3%97+Android;Open-source+media+apps%2C+built+for+fun" alt="MuMu SD" />
 
 **独立开发者 · 复古掌机 / 嵌入式 Linux / Android 本地多媒体软件**<br>
 *Indie Developer · Retro Handheld × Embedded Linux × Android · Local Media Software*
@@ -12,45 +12,42 @@
 
 ---
 
-## 🧑‍💻 关于我 · About
+## 关于我 · About
 
-- 🔭 **方向 Focus** — 复古掌机（ANBERNIC RG34XX / H700、RG Rotate、MIYOO Flip 355）与 Android / 嵌入式 Linux 上的本地多媒体软件
+- **方向 Focus** — 复古掌机（ANBERNIC RG34XX / H700、RG Rotate、MIYOO Flip 355）与 Android / 嵌入式 Linux 上的本地多媒体软件
   <br>*Local media software for retro handhelds and embedded Linux / Android.*<br>
   
-- 🎵 **MuMuPlayer** — 掌机与 Android 音乐播放器：开源仓库覆盖 H700 / MIYOO 与 Android 方屏版（RG Rotate）
+- **MuMuPlayer** — 掌机与 Android 音乐播放器：开源仓库覆盖 H700 / MIYOO 与 Android 方屏版（RG Rotate）
   <br>*Music player for handhelds &amp; Android — H700 / MIYOO open-source builds plus a square-screen Android build for RG Rotate.*<br>
 
   
-- 🎬 **MuMuVideo** — 三端本地视频播放器：H700 / MIYOO Flip 355 / Android
+- **MuMuVideo** — 三端本地视频播放器：H700 / MIYOO Flip 355 / Android
   <br>*Local video player across three platforms: H700 / MIYOO Flip 355 / Android.*<br>
 
   
-- 🧰 **小工具 Utilities** — NCM2MP3 · Poster · ABC：纯前端单页，零依赖、零构建、开箱即用
+- **小工具 Utilities** — NCM2MP3 · Poster · ABC：纯前端单页，零依赖、零构建、开箱即用
   <br>*Zero-dependency single-page web tools — open and use, no build required.*<br>
 
   
-- 📫 **交流 Contact** — 欢迎在对应仓库提 Issue 反馈问题或提建议
+- **交流 Contact** — 欢迎在对应仓库提 Issue 反馈问题或提建议
   <br>*Issues and suggestions are welcome in each repository.*<br>
 
 ---
 
-## 🚀 主要项目 · Main Projects
+## 主要项目 · Main Projects
 
-| 🎵 音乐播放器 · Music Players | 🎬 视频与游戏 · Video & Games |
-| :--- | :--- |
-| **🎵 [MuMu_Player-Open](https://github.com/sd5212146/MuMu_Player-Open)**<br>面向复古掌机的开源本地音乐播放器（ANBERNIC RG34XX / H700 · MIYOO Flip 355 · Android 版 Anbernic RG Rotate）<br><sub><i>Open-source local music player for retro handhelds &amp; Android (RG Rotate)</i></sub><br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![mpv](https://img.shields.io/badge/mpv-3B5526?style=flat-square) ![SDL2](https://img.shields.io/badge/SDL2-1E4E79?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2F6F44?style=flat-square)<br><sub>歌词 · 封面 · 10 段均衡器 · 拼音搜索 · 合盖待机 / 背光适配 · Android 方屏版<br>Lyrics · Covers · 10-band EQ · Pinyin search · Lid standby &amp; backlight · Android square-screen edition</sub> | **🎬 [MuMu_Video](https://github.com/sd5212146/MuMu_Video)**<br>面向掌机与嵌入式的本地视频播放器（H700 / MIYOO Flip 355 / Android 三端）<br><sub><i>Local video player for handhelds &amp; embedded Linux &amp; Android</i></sub><br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![libmpv](https://img.shields.io/badge/libmpv-3B5526?style=flat-square) ![GPL-2.0](https://img.shields.io/badge/GPL--2.0-2F6F44?style=flat-square)<br><sub>字幕 · 多音轨 · 硬解（cedar / rkmpp / libVLC）· 续播连播<br>Subtitles · Multi-audio · HW decode · Resume &amp; autoplay next</sub> |
-| **🕹️ [wordQC](https://github.com/sd5212146/wordQC)**<br>文字传奇 Web（WordCQ）—— 文字放置类 RPG 网页游戏<br><sub><i>WordCQ — a browser-based text idle RPG</i></sub><br><br>![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)<br><sub>多职业 · 装备掉落 · 技能学习 · 地图探索 · JSON 存档<br>Classes · Gear drops · Skills · Map exploration · JSON saves</sub> | **🧰 更多项目 · More Projects**<br>NCM2MP3 · Poster · ABC<br><sub>见下方列表 / see the list below ↓</sub> |
-
-- 🎧 **[NCM2MP3](https://github.com/sd5212146/NCM2MP3)** — Miller 音乐解析工具：浏览器里解密网易云 NCM、编辑标签与歌词、在线匹配封面、批量导出
-  <br>*Miller Music Parser — decrypt NetEase .ncm in the browser, edit tags &amp; lyrics, match metadata online, batch export*
-- 🏅 **[Poster](https://github.com/sd5212146/Poster)** — 光荣榜海报生成器：三套模板 · 四种尺寸 · Canvas 2D 即填即出、批量导出 ZIP
-  <br>*Glory-board poster generator — 3 templates, 4 sizes, Canvas 2D live preview, batch ZIP export*
-- 📚 **[ABC](https://github.com/sd5212146/ABC)** — 单词通 · Word Master：小学到大学四级词库 9892 词的纯前端背单词：学习 / 复习 / 错词 / 综合测试
-  <br>*Word Master — client-side vocabulary trainer with 9,892 words across 4 levels: study, review, mistakes, mixed tests*
+| 项目 · Projects |
+| :--- |
+| **[MuMu_Player-Open](https://github.com/sd5212146/MuMu_Player-Open)**<br>面向复古掌机的开源本地音乐播放器（ANBERNIC RG34XX / H700 · MIYOO Flip 355 · Android 版 Anbernic RG Rotate）<br><sub><i>Open-source local music player for retro handhelds &amp; Android (RG Rotate)</i></sub><br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![mpv](https://img.shields.io/badge/mpv-3B5526?style=flat-square) ![SDL2](https://img.shields.io/badge/SDL2-1E4E79?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2F6F44?style=flat-square)<br><sub>歌词 · 封面 · 10 段均衡器 · 拼音搜索 · 合盖待机 / 背光适配 · Android 方屏版<br>Lyrics · Covers · 10-band EQ · Pinyin search · Lid standby &amp; backlight · Android square-screen edition</sub> |
+| **[MuMu_Video](https://github.com/sd5212146/MuMu_Video)**<br>面向掌机与嵌入式的本地视频播放器（H700 / MIYOO Flip 355 / Android 三端）<br><sub><i>Local video player for handhelds &amp; embedded Linux &amp; Android</i></sub><br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![libmpv](https://img.shields.io/badge/libmpv-3B5526?style=flat-square) ![GPL-2.0](https://img.shields.io/badge/GPL--2.0-2F6F44?style=flat-square)<br><sub>字幕 · 多音轨 · 硬解（cedar / rkmpp / libVLC）· 续播连播<br>Subtitles · Multi-audio · HW decode · Resume &amp; autoplay next</sub> |
+| **[wordQC](https://github.com/sd5212146/wordQC)**<br>文字传奇 Web（WordCQ）—— 文字放置类 RPG 网页游戏<br><sub><i>WordCQ — a browser-based text idle RPG</i></sub><br><br>![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)<br><sub>多职业 · 装备掉落 · 技能学习 · 地图探索 · JSON 存档<br>Classes · Gear drops · Skills · Map exploration · JSON saves</sub> |
+| **[NCM2MP3](https://github.com/sd5212146/NCM2MP3)**<br>Miller 音乐解析工具 —— 纯浏览器的网易云 NCM 解密、标签 / 歌词编辑、在线匹配歌词封面、批量导出：零依赖、零构建、离线可用。<br><sub><i>Miller Music Parser — browser-only NetEase .ncm decryption, tag &amp; lyric editing, online metadata matching and batch export; zero dependencies, zero build, offline-first.</i></sub><br><br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2F6F44?style=flat-square)<br><sub>NCM 解密 · 标签 / 歌词编辑 · 在线匹配 · 批量导出<br>NCM decrypt · Tag &amp; lyric editing · Online matching · Batch export</sub> |
+| **[Poster](https://github.com/sd5212146/Poster)**<br>光荣榜海报生成器 —— 纯前端 Canvas 2D 海报制作：荣耀金榜 / 星辰先锋 / 青春榜样 三套模板、四种尺寸、名单与照片批量导入，PNG/JPG 与批量 ZIP 导出。<br><sub><i>Glory-board poster generator — pure client-side Canvas 2D: 3 templates, 4 sizes, bulk roster &amp; photo import, PNG/JPG export and batch ZIP.</i></sub><br><br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2F6F44?style=flat-square)<br><sub>Canvas 2D · 三套模板 · 四种尺寸 · 批量导出<br>Canvas 2D · 3 templates · 4 sizes · Batch export</sub> |
+| **[ABC](https://github.com/sd5212146/ABC)**<br>单词通（Word Master）—— 纯前端英语背单词：小学 / 初中 / 高中 / 大学四级词库共 9892 词（音标 · 词根 · 释义 · 例句），学习 / 复习 / 错词 / 综合测试。<br><sub><i>Word Master — client-side English vocabulary trainer: 9,892 words across primary / junior / senior / college levels, with study, review, mistake drills and mixed tests.</i></sub><br><br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2F6F44?style=flat-square)<br><sub>9892 词 · 四级词库 · 音标 / 词根 / 例句 · 学习 / 复习 / 错词 / 综合测试<br>9,892 words · 4 levels · Phonetics / roots / examples · Study / Review / Mistakes / Mixed tests</sub> |
 
 ---
 
-## 📸 实机预览 · Preview
+## 实机预览 · Preview
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/4823078e-94b3-4424-8c27-a9c3c0ed7252" height="160" alt="MuMuPlayer on ANBERNIC RG34XX-SP" />
@@ -62,7 +59,7 @@
 
 ---
 
-## 🛠️ 技术栈 · Tech Stack
+## 技术栈 · Tech Stack
 
 <div align="center">
 
@@ -72,7 +69,7 @@
 
 ---
 
-## 📊 GitHub 统计 · Stats
+## GitHub 统计 · Stats
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=sd5212146&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
