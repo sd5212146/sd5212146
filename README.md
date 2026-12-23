@@ -54,6 +54,14 @@
 ## 实机预览 · Preview
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMuTv/main/docs/top.jpg" height="160" alt="MuMu TV on Nintendo Switch" />
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMuTv/main/docs/home.jpg" height="160" alt="MuMu TV home screen" />
+  <br>
+  <sub>MuMuTV · 实机运行效果 / On-device preview · Nintendo Switch（NS）</sub>
+</div>
+
+
+<div align="center">
   <img src="https://github.com/user-attachments/assets/4823078e-94b3-4424-8c27-a9c3c0ed7252" height="160" alt="MuMuPlayer on ANBERNIC RG34XX-SP" />
   <img src="https://github.com/user-attachments/assets/c69b892b-6845-4473-bc40-ff54029aff67" height="160" alt="MuMuPlayer library and search" />
   <img src="https://github.com/user-attachments/assets/883e11e7-5d19-482b-99db-976f43a75f4e" height="160" alt="MuMuPlayer now playing" />
