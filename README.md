@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=3B82F6&center=true&vCenter=true&width=660&lines=Hi%2C+I%27m+MuMu+SD;Retro+handheld+%C3%97+Embedded+Linux+%C3%97+Android;Open-source+media+apps%2C+built+for+fun" alt="MuMu SD" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=3B82F6&center=true&vCenter=true&width=660&lines=Hi%2C+I%27m+MuMu+SD;Retro+handheld+%C3%97+Embedded+Linux+%C3%97+Android+%C3%97+G%26W;Open-source+media+apps%2C+built+for+fun" alt="MuMu SD" />
 
-**独立开发者 · 复古掌机 / 嵌入式 Linux / Android 本地多媒体软件**<br>
-*Indie Developer · Retro Handheld × Embedded Linux × Android · Local Media Software*
+**独立开发者 · 复古掌机 / 嵌入式 Linux / Android / Game & Watch 本地多媒体软件**<br>
+*Indie Developer · Retro Handheld × Embedded Linux × Android × Game & Watch · Local Media Software*
 
 [![Followers](https://img.shields.io/github/followers/sd5212146?label=Followers&style=flat-square&color=3B82F6)](https://github.com/sd5212146?tab=followers)
 ![Profile Views](https://komarev.com/ghpvc/?username=sd5212146&label=Profile%20views&style=flat-square&color=3B82F6)
@@ -14,14 +14,14 @@
 
 ## 关于我 · About
 
-- **方向 Focus** — 复古掌机（ANBERNIC RG34XX / H700、RG Rotate、MIYOO Flip 355）与 Android / 嵌入式 Linux 上的本地多媒体软件
-  <br>*Local media software for retro handhelds and embedded Linux / Android.*<br>
+- **方向 Focus** — 复古掌机（ANBERNIC RG34XX / H700、RG Rotate、MIYOO Flip 355）、任天堂 Game & Watch 复刻机与 Android / 嵌入式 Linux 上的本地多媒体软件
+  <br>*Local media software for retro handhelds, the Nintendo Game & Watch and embedded Linux / Android.*<br>
   
 - **MuMuTV** — Nintendo Switch（NS）首个完善点播源的 TVBox：点播 / 直播 / 本地视频（libnx 纯 C）
   <br>*The first complete-VOD TVBox for Nintendo Switch — on-demand, live &amp; local media in pure C (libnx).*<br>
 
-- **MuMuPlayer** — 掌机与 Android 音乐播放器：开源仓库覆盖 H700 / MIYOO 与 Android 版（适配 RG Rotate 方屏，兼容其他安卓设备）
-  <br>*Music player for handhelds &amp; Android — H700 / MIYOO open-source builds plus an Android build tuned for the RG Rotate screen and running on other Android devices.*<br>
+- **MuMuPlayer** — 四端音乐播放器：开源仓库覆盖 H700 / MIYOO / Android（适配 RG Rotate 方屏，兼容其他安卓设备），外加任天堂 Game & Watch 裸机自制程序版
+  <br>*Music player in four editions — H700 / MIYOO / Android (tuned for the RG Rotate screen, runs on other Android devices), plus a bare-metal Game & Watch homebrew.*<br>
 
   
 - **MuMuVideo** — 三端本地视频播放器：H700 / MIYOO Flip 355 / Android
@@ -42,7 +42,7 @@
 | 项目 · Projects |
 | :--- |
 | **[MuMuTv](https://github.com/sd5212146/MuMuTv)**<br>Nintendo Switch（NS）首个完善点播源的 TVBox —— 点播 / 直播 / 本地视频（libnx 纯 C）<br><sub><i>The first complete-VOD TVBox for Nintendo Switch — on-demand, live &amp; local media, pure C (libnx)</i></sub><br><br>![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![libnx](https://img.shields.io/badge/libnx-1F6FEB?style=flat-square) ![ffmpeg](https://img.shields.io/badge/ffmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![Nintendo Switch](https://img.shields.io/badge/Nintendo%20Switch-E60012?style=flat-square&logo=nintendoswitch&logoColor=white)<br><sub>苹果CMS 点播源 · 9 内置源 + 自定义 · 手机网页管理 · NVDEC 硬解 · 小窗 / 全屏控件<br>maccms VOD sources · 9 built-in + custom · phone web manage · NVDEC decode · PiP &amp; fullscreen controls</sub> |
-| **[MuMu_Player-Open](https://github.com/sd5212146/MuMu_Player-Open)**<br>面向复古掌机的开源本地音乐播放器（ANBERNIC RG34XX / H700 · MIYOO Flip 355 · Android 版适配 RG Rotate 方屏，兼容其他安卓设备）<br><sub><i>Open-source local music player for retro handhelds &amp; Android (tuned for RG Rotate, runs on other Android devices)</i></sub><br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![mpv](https://img.shields.io/badge/mpv-3B5526?style=flat-square) ![SDL2](https://img.shields.io/badge/SDL2-1E4E79?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2F6F44?style=flat-square)<br><sub>歌词 · 封面 · 10 段均衡器 · 拼音搜索 · 合盖待机 / 背光适配 · Android 版（Android 9+）<br>Lyrics · Covers · 10-band EQ · Pinyin search · Lid standby &amp; backlight · Android build (Android 9+, other devices supported)</sub> |
+| **[MuMu_Player-Open](https://github.com/sd5212146/MuMu_Player-Open)**<br>面向复古掌机的开源本地音乐播放器，四端统一 v1.0.12（ANBERNIC RG34XX / H700 · MIYOO Flip 355 · Android 版适配 RG Rotate 方屏 · 任天堂 Game & Watch 裸机 homebrew）<br><sub><i>Open-source local music player shipped for four editions on v1.0.12 — retro handhelds, Android (tuned for RG Rotate) and a bare-metal Nintendo Game & Watch homebrew</i></sub><br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![mpv](https://img.shields.io/badge/mpv-3B5526?style=flat-square) ![SDL2](https://img.shields.io/badge/SDL2-1E4E79?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![STM32H7](https://img.shields.io/badge/STM32H7-032FCC?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2F6F44?style=flat-square)<br><sub>歌词 · 封面 · 10 段均衡器 · 拼音搜索 · 合盖待机 / 背光适配 · G&W 版 320×240 全自绘（minimp3 + GB2312 字库，完全不联网）<br>Lyrics · Covers · 10-band EQ · Pinyin search · Lid standby &amp; backlight · the G&amp;W build is drawn from scratch (minimp3 + GB2312 font, fully offline)</sub> |
 | **[MuMu_Video](https://github.com/sd5212146/MuMu_Video)**<br>面向掌机与嵌入式的本地视频播放器（H700 / MIYOO Flip 355 / Android 三端）<br><sub><i>Local video player for handhelds &amp; embedded Linux &amp; Android</i></sub><br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![libmpv](https://img.shields.io/badge/libmpv-3B5526?style=flat-square) ![GPL-2.0](https://img.shields.io/badge/GPL--2.0-2F6F44?style=flat-square)<br><sub>字幕 · 多音轨 · 硬解（cedar / rkmpp / libVLC）· 续播连播<br>Subtitles · Multi-audio · HW decode · Resume &amp; autoplay next</sub> |
 | **[wordQC](https://github.com/sd5212146/wordQC)**<br>文字传奇 Web（WordCQ）—— 文字放置类 RPG 网页游戏<br><sub><i>WordCQ — a browser-based text idle RPG</i></sub><br><br>![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)<br><sub>多职业 · 装备掉落 · 技能学习 · 地图探索 · JSON 存档<br>Classes · Gear drops · Skills · Map exploration · JSON saves</sub> |
 | **[NCM2MP3](https://github.com/sd5212146/NCM2MP3)**<br>Miller 音乐解析工具 —— 纯浏览器的网易云 NCM 解密、标签 / 歌词编辑、在线匹配歌词封面、批量导出：零依赖、零构建、离线可用。<br><sub><i>Miller Music Parser — browser-only NetEase .ncm decryption, tag &amp; lyric editing, online metadata matching and batch export; zero dependencies, zero build, offline-first.</i></sub><br><br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2F6F44?style=flat-square)<br><sub>NCM 解密 · 标签 / 歌词编辑 · 在线匹配 · 批量导出<br>NCM decrypt · Tag &amp; lyric editing · Online matching · Batch export</sub> |
@@ -66,7 +66,15 @@
   <img src="https://github.com/user-attachments/assets/c69b892b-6845-4473-bc40-ff54029aff67" height="160" alt="MuMuPlayer library and search" />
   <img src="https://github.com/user-attachments/assets/883e11e7-5d19-482b-99db-976f43a75f4e" height="160" alt="MuMuPlayer now playing" />
   <br>
-  <sub>MuMuPlayer-Open · 实机运行效果 / On-device preview · ANBERNIC RG34XX-SP (H700) &amp; MIYOO Flip 355</sub>
+  <sub>MuMuPlayer-Open · 掌机版实机效果 / handheld preview · ANBERNIC RG34XX-SP (H700) &amp; MIYOO Flip 355</sub>
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/gw-library.jpg" height="150" alt="MuMuPlayer Game & Watch library" />
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/gw-player-pink.jpg" height="150" alt="MuMuPlayer Game & Watch player, pink skin" />
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/gw-player-dark.jpg" height="150" alt="MuMuPlayer Game & Watch player, dark skin" />
+  <br>
+  <sub>MuMuPlayer-Open · Game & Watch 版（Retro-Go SD 裸机，320×240）/ bare-metal homebrew on the Nintendo Game & Watch</sub>
 </div>
 
 ---
