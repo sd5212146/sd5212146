@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=3B82F6&center=true&vCenter=true&width=660&lines=Hi%2C+I%27m+MuMu+SD;Retro+handheld+%C3%97+Embedded+Linux+%C3%97+Android+%C3%97+G%26W;Open-source+media+apps%2C+built+for+fun" alt="MuMu SD" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=3B82F6&center=true&vCenter=true&width=780&lines=Hi%2C+I%27m+MuMu+SD;Retro+handheld+%C3%97+Embedded+Linux+%C3%97+Android+%C3%97+G%26W+%C3%97+Switch;Open-source+media+apps%2C+built+for+fun" alt="MuMu SD" />
 
-**独立开发者 · 复古掌机 / 嵌入式 Linux / Android / Game & Watch 本地多媒体软件**<br>
-*Indie Developer · Retro Handheld × Embedded Linux × Android × Game & Watch · Local Media Software*
+**独立开发者 · 复古掌机 / 嵌入式 Linux / Android / Game & Watch / Nintendo Switch 本地多媒体软件**<br>
+*Indie Developer · Retro Handheld × Embedded Linux × Android × Game & Watch × Switch · Local Media Software*
 
 [![Followers](https://img.shields.io/github/followers/sd5212146?label=Followers&style=flat-square&color=3B82F6)](https://github.com/sd5212146?tab=followers)
 ![Profile Views](https://komarev.com/ghpvc/?username=sd5212146&label=Profile%20views&style=flat-square&color=3B82F6)
@@ -20,8 +20,8 @@
 - **MuMuTV** — Nintendo Switch（NS）首个完善点播源的 TVBox：点播 / 直播 / 本地视频（libnx 纯 C）
   <br>*The first complete-VOD TVBox for Nintendo Switch — on-demand, live &amp; local media in pure C (libnx).*<br>
 
-- **MuMuPlayer** — 四端音乐播放器：开源仓库覆盖 H700 / MIYOO / Android（适配 RG Rotate 方屏，兼容其他安卓设备），外加任天堂 Game & Watch 裸机自制程序版
-  <br>*Music player in four editions — H700 / MIYOO / Android (tuned for the RG Rotate screen, runs on other Android devices), plus a bare-metal Game & Watch homebrew.*<br>
+- **MuMuPlayer** — 五端音乐播放器：开源仓库覆盖 H700 / MIYOO / Android（适配 RG Rotate 方屏，兼容其他安卓设备），外加任天堂 Game & Watch 裸机自制程序版与 Nintendo Switch（libnx 纯 C，支持触摸屏与中英双语）
+  <br>*Music player in five editions — H700 / MIYOO / Android (tuned for the RG Rotate screen, runs on other Android devices), a bare-metal Game & Watch homebrew, and a Nintendo Switch build (libnx pure C, touch + bilingual).*<br>
 
   
 - **MuMuVideo** — 三端本地视频播放器：H700 / MIYOO Flip 355 / Android
