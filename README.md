@@ -68,7 +68,7 @@ NCM2MP3 · Poster · ABC：纯前端单页，零依赖、零构建、开箱即�
 ## 实机预览 · Preview
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sd5212146/MuMuTv/main/docs/top.jpg" height="160" alt="MuMu TV on Nintendo Switch" /><br>
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMuTv/main/docs/top.jpg" height="160" alt="MuMu TV on Nintendo Switch" />
   <img src="https://raw.githubusercontent.com/sd5212146/MuMuTv/main/docs/home.jpg" height="160" alt="MuMu TV home screen" />
   <br>
   <sub>MuMuTV · 实机运行效果 / On-device preview · Nintendo Switch（NS）</sub>
@@ -84,30 +84,30 @@ NCM2MP3 · Poster · ABC：纯前端单页，零依赖、零构建、开箱即�
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/gw-library.jpg" height="150" alt="MuMuPlayer Game & Watch library" /><br>
-  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/gw-player-pink.jpg" height="150" alt="MuMuPlayer Game & Watch player, pink skin" /><br>
-  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/gw-player-dark.jpg" height="150" alt="MuMuPlayer Game & Watch player, dark skin" /><br>
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/gw-library.jpg" height="150" alt="MuMuPlayer Game & Watch library" />
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/gw-player-pink.jpg" height="150" alt="MuMuPlayer Game & Watch player, pink skin" />
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/gw-player-dark.jpg" height="150" alt="MuMuPlayer Game & Watch player, dark skin" />
   <br>
   <sub>MuMuPlayer-Open · Game & Watch 版（Retro-Go SD 裸机，320×240）/ bare-metal homebrew on the Nintendo Game & Watch</sub>
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Video/main/docs/screenshots/switch-hbmenu.jpg" height="170" alt="MuMuPlayer / MuMuTV / MuMuVideo in Switch hbmenu" /><br>
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Video/main/docs/screenshots/switch-hbmenu.jpg" height="170" alt="MuMuPlayer / MuMuTV / MuMuVideo in Switch hbmenu" />
   <br>
   <sub>MuMu 系列 · Nintendo Switch hbmenu：MuMuPlayer（蓝）· MuMuTV（深蓝）· MuMuVideo（红） / the MuMu family on Switch</sub>
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/switch-player.jpg" height="150" alt="MuMuPlayer on Nintendo Switch, player" /><br>
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/switch-player.jpg" height="150" alt="MuMuPlayer on Nintendo Switch, player" />
   <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Player-Open/main/docs/screenshots/switch-settings.jpg" height="150" alt="MuMuPlayer on Nintendo Switch, settings" /><br>
   <br>
   <sub>MuMuPlayer-Open · Nintendo Switch 版（libnx 纯 C，触摸屏 + 中英双语）/ Switch build of the music player</sub>
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Video/main/docs/screenshots/switch-library.jpg" height="150" alt="MuMuVideo on Nintendo Switch, library" /><br>
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Video/main/docs/screenshots/switch-library.jpg" height="150" alt="MuMuVideo on Nintendo Switch, library" />
   <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Video/main/docs/screenshots/switch-player.jpg" height="150" alt="MuMuVideo on Nintendo Switch, mini player" /><br>
-  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Video/main/docs/screenshots/switch-fullscreen.jpg" height="150" alt="MuMuVideo on Nintendo Switch, fullscreen with subtitles" /><br>
+  <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Video/main/docs/screenshots/switch-fullscreen.jpg" height="150" alt="MuMuVideo on Nintendo Switch, fullscreen with subtitles" />
   <img src="https://raw.githubusercontent.com/sd5212146/MuMu_Video/main/docs/screenshots/switch-settings.jpg" height="150" alt="MuMuVideo on Nintendo Switch, settings" /><br>
   <br>
   <sub>MuMuVideo · Nintendo Switch 版（视频库 / 小窗播放 / 全屏字幕 / 设置）/ Switch build of the video player<br>⚠ Switch 端文件名请用拼音 / 英文（exFAT 读取层不支持中文 / 日文文件名）· use pinyin / English file names on Switch</sub>
