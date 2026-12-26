@@ -13,27 +13,41 @@
 ---
 
 ## 关于我 · About
+> 复古掌机 · 嵌入式 · 本地多媒体自制开发
 
-- **方向 Focus** — 复古掌机（ANBERNIC RG34XX / H700、RG Rotate、MIYOO Flip 355）、任天堂 Game & Watch 复刻机与 Android / 嵌入式 Linux 上的本地多媒体软件
-  <br>*Local media software for retro handhelds, the Nintendo Game & Watch and embedded Linux / Android.*<br>
-  
-- **MuMuTV** — Nintendo Switch（NS）首个完善点播源的 TVBox：点播 / 直播 / 本地视频（libnx 纯 C）
-  <br>*The first complete-VOD TVBox for Nintendo Switch — on-demand, live &amp; local media in pure C (libnx).*<br>
+🎯 **方向 Focus**
 
-- **MuMuPlayer** — 五端音乐播放器：开源仓库覆盖 H700 / MIYOO / Android（适配 RG Rotate 方屏，兼容其他安卓设备），外加任天堂 Game & Watch 裸机自制程序版与 Nintendo Switch（libnx 纯 C，支持触摸屏与中英双语）
-  <br>*Music player in five editions — H700 / MIYOO / Android (tuned for the RG Rotate screen, runs on other Android devices), a bare-metal Game & Watch homebrew, and a Nintendo Switch build (libnx pure C, touch + bilingual).*<br>
+复古掌机（ANBERNIC RG34XX / H700、RG Rotate、MIYOO Flip 355）、任天堂 Game & Watch 复刻机与 Android / 嵌入式 Linux 上的本地多媒体软件
+<br>*Local media software for retro handhelds, the Nintendo Game & Watch and embedded Linux / Android.*
 
-  
-- **MuMuVideo** — 四端本地视频播放器：H700 / MIYOO Flip 355 / Android / Nintendo Switch（libnx 纯 C，触摸屏 + 中英双语 + NVDEC 硬解）
-  <br>*Local video player in four editions: H700 / MIYOO Flip 355 / Android / Nintendo Switch (libnx pure C, touch + bilingual + NVDEC).*<br>
+---
 
-  
-- **小工具 Utilities** — NCM2MP3 · Poster · ABC：纯前端单页，零依赖、零构建、开箱即用
-  <br>*Zero-dependency single-page web tools — open and use, no build required.*<br>
+📺 **MuMuTV**
 
-  
-- **交流 Contact** — 欢迎在对应仓库提 Issue 反馈问题或提建议
-  <br>*Issues and suggestions are welcome in each repository.*<br>
+Nintendo Switch（NS）首个完善点播源的 TVBox：点播 / 直播 / 本地视频（libnx 纯 C）
+<br>*The first complete-VOD TVBox for Nintendo Switch — on-demand, live & local media in pure C (libnx).*
+
+🎵 **MuMuPlayer**
+
+五端音乐播放器：开源仓库覆盖 H700 / MIYOO / Android（适配 RG Rotate 方屏，兼容其他安卓设备），外加任天堂 Game & Watch 裸机自制程序版与 Nintendo Switch（libnx 纯 C，支持触摸屏与中英双语）
+<br>*Music player in five editions — H700 / MIYOO / Android (tuned for the RG Rotate screen, runs on other Android devices), a bare-metal Game & Watch homebrew, and a Nintendo Switch build (libnx pure C, touch + bilingual).*
+
+🎬 **MuMuVideo**
+
+四端本地视频播放器：H700 / MIYOO Flip 355 / Android / Nintendo Switch（libnx 纯 C，触摸屏 + 中英双语 + NVDEC 硬解）
+<br>*Local video player in four editions: H700 / MIYOO Flip 355 / Android / Nintendo Switch (libnx pure C, touch + bilingual + NVDEC).*
+
+🔧 **小工具 Utilities**
+
+NCM2MP3 · Poster · ABC：纯前端单页，零依赖、零构建、开箱即用
+<br>*Zero-dependency single-page web tools — open and use, no build required.*
+
+---
+
+💬 **交流 Contact**
+
+欢迎在对应仓库提 Issue 反馈问题或提建议
+<br>*Issues and suggestions are welcome in each repository.*
 
 ---
 
