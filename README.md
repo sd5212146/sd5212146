@@ -28,7 +28,6 @@
 <br>
 <br>
 <br>
-<br>
 
 <sub>Android handheld → PC low-latency screen &amp; audio mirroring with reverse control. In-process avcodec, 60 fps, ~1.5 ms pipeline.</sub>
 <br>
