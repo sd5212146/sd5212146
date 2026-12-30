@@ -27,7 +27,6 @@
 安卓掌机 → PC 影像终端：把掌机画面与声音低延迟投到电脑，用电脑的鼠标 / 键盘 / 手柄反向操作。进程内 avcodec 解码，真机实测 60 FPS、管线约 1.5 ms，附自带全部运行环境的傻瓜包。
 <br>
 <br>
-<br>
 
 <sub>Android handheld → PC low-latency screen &amp; audio mirroring with reverse control. In-process avcodec, 60 fps, ~1.5 ms pipeline.</sub>
 <br>
