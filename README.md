@@ -33,6 +33,19 @@
 </td>
 <td width="50%" valign="top">
 
+### [MuMuLink-Receiver](https://github.com/sd5212146/MuMuLink-Receiver)
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/OpenGL_ES_3-0F9D58?style=flat-square" /> <img src="https://img.shields.io/badge/MediaCodec-2196F3?style=flat-square" /> <img src="https://img.shields.io/badge/No--Gradle-4B5563?style=flat-square" /> <img src="https://img.shields.io/badge/APK_1.1_MB-3DDC84?style=flat-square" />
+
+电脑端 MuMuLink 的电视端兄弟项目：闲置安卓电视 / 便携屏 / 旧手机装一个 1.1 MB 的 APK，就能无线接掌机画面，全程不用电脑。纯 Java 无 AndroidX、无 Gradle，FSR 超分 + 帧混合 / 光流补帧，中英双语界面并内置离线使用说明。
+
+<sub>TV-side sibling of MuMu_Link: a 1.1 MB APK turns an Android TV / portable screen / old phone into a wireless handheld display — no PC. Pure Java (no AndroidX, no Gradle), FSR upscaling, frame interpolation, bilingual UI with an offline guide.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [MuMu_Player-Open](https://github.com/sd5212146/MuMu_Player-Open)
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" /> <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/mpv-3B5526?style=flat-square" /> <img src="https://img.shields.io/badge/GPL--3.0-2F6F44?style=flat-square" />
@@ -42,8 +55,6 @@
 <sub>Local music player in six editions — handhelds, Android, bare-metal Game &amp; Watch, Switch and a static RG Nano opk. Lyrics, covers, 10-band EQ, pinyin search, lid standby.</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [MuMuTv](https://github.com/sd5212146/MuMuTv)
@@ -55,6 +66,8 @@ Nintendo Switch 上首个完善点播源的 TVBox：点播 / 直播 / 本地视�
 <sub>The first complete-VOD TVBox for Nintendo Switch — on-demand, live &amp; local media, pure C with libnx.</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [MuMu_Video](https://github.com/sd5212146/MuMu_Video)
@@ -64,6 +77,17 @@ Nintendo Switch 上首个完善点播源的 TVBox：点播 / 直播 / 本地视�
 四端本地视频播放器：H700 / MIYOO Flip 355 / Android / Nintendo Switch。libmpv + 硬解（cedar / rkmpp / libVLC / NVDEC），支持字幕、多音轨、续播连播。
 
 <sub>Local video player in four editions (H700 / MIYOO / Android / Switch): libmpv + HW decode, subtitles, multi-audio, resume &amp; next-up.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [NCM2MP3](https://github.com/sd5212146/NCM2MP3)
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/GPL--3.0-2F6F44?style=flat-square" />
+
+纯浏览器网易云 NCM 解密、标签 / 歌词编辑、在线匹配歌词封面、批量导出；零依赖、零构建、离线可用。
+
+<sub><i>Browser-only NetEase .ncm decryption, tag &amp; lyric editing, metadata matching and batch export.</i></sub>
 
 </td>
 </tr>
@@ -134,18 +158,7 @@ Nintendo Switch 上首个完善点播源的 TVBox：点播 / 直播 / 本地视�
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### [NCM2MP3](https://github.com/sd5212146/NCM2MP3)
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/GPL--3.0-2F6F44?style=flat-square" />
-
-纯浏览器网易云 NCM 解密、标签 / 歌词编辑、在线匹配歌词封面、批量导出；零依赖、零构建、离线可用。
-
-<sub><i>Browser-only NetEase .ncm decryption, tag &amp; lyric editing, metadata matching and batch export.</i></sub>
-
-</td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### [Poster](https://github.com/sd5212146/Poster)
 
@@ -156,9 +169,7 @@ Nintendo Switch 上首个完善点播源的 TVBox：点播 / 直播 / 本地视�
 <sub><i>Glory-board poster generator: 3 templates, 4 sizes, bulk import, PNG/JPG and ZIP export.</i></sub>
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### [ABC](https://github.com/sd5212146/ABC)
 
@@ -169,7 +180,7 @@ Nintendo Switch 上首个完善点播源的 TVBox：点播 / 直播 / 本地视�
 <sub><i>Client-side English vocabulary trainer: 9,892 words across four levels with study, review and tests.</i></sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### [wordQC](https://github.com/sd5212146/wordQC)
 
